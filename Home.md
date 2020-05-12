@@ -1,1 +1,2 @@
-Welcome to the multi-robot-simulator wiki!
+Welcome to the CLOiSim:multi-robot-simulator wiki!
+
