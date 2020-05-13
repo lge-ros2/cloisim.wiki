@@ -12,9 +12,9 @@ Just following this guide line. [link](https://wiki.unity3d.com/index.php/Csharp
 - Spaces improve readability by decreasing code density
 
 ### Naming
-- Do not use Hungarian notation
+- **Do not use Hungarian notation**
 Do not use a prefix for member variables (_, m_, s_, etc.). If you want to distinguish between local and member variables you should use “this.” in C# and “Me.” in VB.NET.
-- Do use camelCasing for member variables
+- **Do use camelCasing for member variables**
 - Do use camelCasing for parameters
 - Do use camelCasing for local variables
 - Do use PascalCasing for function, property, event, and class names
