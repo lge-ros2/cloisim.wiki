@@ -56,7 +56,17 @@ Refer to [link](https://support.unity3d.com/hc/en-us/articles/208707516-Why-shou
 
 
 ## Physics
-TBD;
+
+### PhysX Engine
+Things just go crazy when you stack too many joints in one model with PhysX. The lack of high fidelity articulated physics support often manifest as the following problems:
+
+- Two rigidly joined rigid bodies can be pulled apart under huge force
+- Mass ratio between two joined rigid bodies is limited to less than 1:10 in order to maintain joint stability
+- Heavy weight at the end of a long rope makes the rope springy, jumpy and unstable
+- Motors are soft and cannot deliver enough power to drive multi-level articulated robotics
+- Doors, hands, wheels wobble around their joint axis under heavy load
+- Simulation step size (time interval) has to be reduced to too small to provide the needed accuracy which kills the performance
+
 
 ## Project settings
 TBD;
