@@ -23,9 +23,9 @@ Do not use a prefix for member variables (_, m_, s_, etc.). If you want to disti
 
 ## ROS2 <-> Unity
 ### Sensor data
-If you trying to take communicating between ROS2 and Unity, you should consider the directions of rotation are differnt.
-ROS2 ==> CCW 
-Unity ==> CW
+If you trying to take communicating between ROS2 and Unity, you should consider the directions of rotation are different.
+- ROS2 => CCW 
+- Unity => CW
 
 
 # Unity3D related
