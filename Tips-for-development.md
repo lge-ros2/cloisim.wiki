@@ -1,6 +1,6 @@
 # General
 ## Coding Guide line
-- Just following this guide line. [link](https://wiki.unity3d.com/index.php/Csharp_Coding_Guidelines)
+Just following this guide line. [link](https://wiki.unity3d.com/index.php/Csharp_Coding_Guidelines)
 
 ### Bracing
 - Open braces should always be at the beginning of the line after the statement that begins the block.
