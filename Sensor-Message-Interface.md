@@ -1,5 +1,5 @@
 # Generate a proto message 
-※ if you don't want to run './prerequisite.sh', follow the step from 'Download and build'.
+※ If you want custom proto message, follow the step from 'Download and build'.
 
 ## Download and build
 $ git clone https://github.com/protobuf-net/protobuf-net.git
