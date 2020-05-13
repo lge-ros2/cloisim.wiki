@@ -27,6 +27,15 @@ If you trying to take communicating between ROS2 and Unity, you should consider 
 - ROS2 => CCW 
 - Unity => CW
 
+## Protobuf-net
+Consider to use lock(Object) with MemoryStream variable since 'System.IO.**MemoryStream**' is not thread safe.
+If you wan to reuse the MemoryStream which is utilized at Protobuf.Deserialize() function, must rewind the position to set 0 after Write() something on MemoryStream.
+
+
+## NetMQ
+This library does not support UDP.
+
+
 # Unity3D related
 
 ## C# coding for Unity3D
