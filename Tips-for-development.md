@@ -27,8 +27,19 @@ If you trying to take communicating between ROS2 and Unity, you should consider 
 - ROS2 => CCW 
 - Unity => CW
 
-
 # Unity3D related
+
+## C# coding for Unity3D
+When threads are useful to use: 
+When you are computing some expensive and/or long-term operations, Threads can still be useful. Examples of this are:
+- AI
+- Pathfinding
+- Network communication
+- Files operations 
+
+Refer to [link](https://support.unity3d.com/hc/en-us/articles/208707516-Why-should-I-use-Threads-instead-of-Coroutines-)
+
+
 ## Physics
 TBD;
 
