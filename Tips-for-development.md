@@ -67,6 +67,11 @@ Things just go crazy when you stack too many joints in one model with PhysX. The
 - Doors, hands, wheels wobble around their joint axis under heavy load
 - Simulation step size (time interval) has to be reduced to too small to provide the needed accuracy which kills the performance
 
+#### RigidBody
+RigidBody in Unity calculates any moment of inertia from the colliders including all children colliders.
+
+RigidBody Component must be added after all colliders in children tree are loaded.
+And, currently, **inertia values from SDF can not use** directly due to unexpected behavior with physics on Unity3D. So just let the RigidBody Component calculate the inertia momentum automatically.
 
 ## Project settings
 TBD;
