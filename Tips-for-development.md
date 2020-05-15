@@ -73,8 +73,13 @@ RigidBody in Unity calculates any moment of inertia from the colliders including
 RigidBody Component must be added after all colliders in children tree are loaded.
 And, currently, **inertia values from SDF can not use** directly due to unexpected behavior with physics on Unity3D. So just let the RigidBody Component calculate the inertia momentum automatically.
 
-### Time
+## Time
 TBD;
 
 ## Rendering
-TBD;
+
+### Color Space
+for depth shading, we need to change colorspace 'Gamma' to 'Linear'.
+- Project Settings → Player → Other Settings → Color Space
+
+refer to [link](https://www.cambridgeincolour.com/tutorials/gamma-correction.htm)
