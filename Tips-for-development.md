@@ -40,7 +40,9 @@ This library does not support UDP.
 
 # Unity3D related
 
-## C# coding for Unity3D
+## General tips for Unity3D
+
+### thread vs coroutine
 
 When threads are useful to use:
 
@@ -53,6 +55,56 @@ Examples of this are:
 - Files operations 
 
 Refer to [link](https://support.unity3d.com/hc/en-us/articles/208707516-Why-should-I-use-Threads-instead-of-Coroutines-)
+
+## Unity API performance
+
+**Super Heavy**
+
+* _Instantiate_
+
+* _Resources.FindObjectsOfTypeAll_
+  >  because it loads all of those resources (and is clearly super slow at searching anyway)
+
+**Heavy**
+
+* _Destroy_
+
+* _Object(s).FindObjectOfType_
+
+* _GameObject.Find_
+
+* _GetComponentsInChildren (etc)_
+
+* _BroadcastMessage, SendMessageUpwards_
+  >  depending on the number of children/parents
+
+**Medium**
+
+* _GetComponents_
+
+* _GameObject.AddComponent_
+
+* _GameObject.FindWithTag_
+
+* _SendMessage_
+  >  it's fine for events don't use it every Update/OnGUI etc
+
+* _OnGUI_
+  >  but it's more about the number of things you put in it
+
+**Low** (but worth considering)
+
+* _GetComponent_
+
+* _transform, animation, renderer, collider etc_
+
+* _transform.position, transform.rotation for things with parents_
+
+* _Debug.Log_
+  >   is slow if called every frame
+
+
+Refer to [link](https://answers.unity.com/questions/452946/which-unity-functions-are-generally-slowbad-for-pe.html)
 
 
 ## Physics
