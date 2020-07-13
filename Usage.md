@@ -30,11 +30,13 @@ websocket service path: ***ws://127.0.0.1:8080/{service-name}***
 Just send a request data as a JSON format.
 
 #### Supporting Service Name
-+ control  => *url: ws://127.0.0.1:8080/control*
++ **control**  => *url: ws://127.0.0.1:8080/control*
     + Reset simulation
         +   `{"command": "reset"}`
+    + Get device list
+        +   `{"command": "device_list"}`
     
-+ markers  => *url: ws://127.0.0.1:8080/markers*
++ **markers**  => *url: ws://127.0.0.1:8080/markers*
     + Markers are consist of 'group', 'id', 'type', 'color'.
         + 'id' must be unique in 'group'.
         + Check supporing color type in below
