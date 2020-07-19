@@ -41,7 +41,7 @@ Just send a request data as a JSON format.
         + 'id' must be unique in 'group'.
         + Check supporing color type in below
             + Red, Green, Blue, Gray, Orange, Lime, Pink, Purple, Navy, Aqua, Cyan, Magenta, Yellow, Black
-        + There are four type of 'type'. Must describe type properties for each type.
+        + There are four types of 'type'. Must describe _**type properties**_ for each type.
             + line
                 + `"line":{"size":0.03, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1, "y":1.1, "z":10.0}}}`
             + text
@@ -51,16 +51,17 @@ Just send a request data as a JSON format.
             + box
                 + `"box":{"size": 0.2, "point":{"x": 2.1, "y": 3.2, "z": 4.1}}`
     
-    + Add markers
-        + `{"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", (type_properties_here)},]}`
-        + `{"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", "line":{"size":0.03, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1, "y":1.1, "z":10.0}}},]}`
-    + Modify markers
-        + `{"command":"modify", "markers":[{"group":"sample", "id":4, "type":"line", "color":"blue", "line":{"size":0.05, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1,"y":1.1,"z":5.0}}},]}`
-    + Remove markers
-        + `{"command": "remove", "markers":[{"group":"sample","id":5,"type":"line"},]}`
-    + Get markers list
-        + `{"command": "list"}`
-        + `{"command": "list", "filter":{"group": "sample"}}`
+    + Examples
+      + Add markers
+          + `{"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", (_**type_properties**_ here)},]}`
+          + `{"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", "line":{"size":0.03, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1, "y":1.1, "z":10.0}}},]}`
+      + Modify markers
+          + `{"command":"modify", "markers":[{"group":"sample", "id":4, "type":"line", "color":"blue", "line":{"size":0.05, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1,"y":1.1,"z":5.0}}},]}`
+      + Remove markers
+          + `{"command": "remove", "markers":[{"group":"sample","id":5,"type":"line"},]}`
+      + Get markers list
+          + `{"command": "list"}`
+          + `{"command": "list", "filter":{"group": "sample"}}`
 
 ##### Following object feature in 'Text' marker
 + Enable following function
