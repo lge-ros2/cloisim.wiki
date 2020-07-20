@@ -20,6 +20,15 @@ or you can execute '***./run.sh***' script in release [binary](https://github.co
 
   * *And have fun!!!*
 
+### Simulation Manipulation
+
+Ctrl + R : Reset simulation
+
+After select object,
+- Shift + T : Translation
+- Shift + R : Rotation
+- Shift + Y : Translation + Rotation
+
 
 ### Control service 
 
