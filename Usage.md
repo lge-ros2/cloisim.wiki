@@ -32,9 +32,9 @@ Just send a request data as a JSON format.
 #### Supporting Service Name
 + **control**  => *url: ws://127.0.0.1:8080/control*
     + Reset simulation
-        +   `{"command": "reset"}`
+        + `{"command": "reset"}`
     + Get device list
-        +   `{"command": "device_list"}`
+        + `{"command": "device_list"}`
     
 + **markers**  => *url: ws://127.0.0.1:8080/markers*
     + Markers are consist of 'group', 'id', 'type', 'color'.
@@ -71,3 +71,30 @@ Just send a request data as a JSON format.
     + `"text":{"size": 5, "align": "center", "following": "", "text": "Hello, CLOiSim", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
     + `"text":{"size": 5, "align": "center", "following": null, "text": "Hello, CLOiSim", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
 
+
+#### Examples
+```
+cloi2_ws$ wsdump.py ws://127.0.0.1:8080/control
+> {"command": "reset"}
+< {
+  "command": "reset",
+  "result": "ok"
+}
+
+> {"command": "device_list"}
+< {
+  "command": "device_list",
+  "result": [
+    {
+      "UnityRosInit": 49152,
+      "SeochoTowerSeochoTowerElevatorSystem": 49153,
+      "cloi1lidar": 49154,
+      "cloi1gps": 49155,
+      "cloi1MICOM_SENSOR": 49156,
+      "cloi1MICOM_INPUT": 49157,
+      "cloi1realsensergbInfo": 49158,
+      "cloi1realsensergb": 49159
+    }
+  ]
+}
+```
