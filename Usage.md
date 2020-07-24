@@ -72,13 +72,13 @@ Just send a request data as a JSON format.
           + `{"command": "list"}`
           + `{"command": "list", "filter":{"group": "sample"}}`
 
-##### Following object feature in 'Text' marker
-+ Enable following function
-    + Input target object name in simulation on "following" field.
-    + `"text":{"size": 5, "align": "center", "following": "CLOI_Porter_Robot", "text": "Hello, CLOiSim!!", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
-+ Disable following function 
-    + `"text":{"size": 5, "align": "center", "following": "", "text": "Hello, CLOiSim", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
-    + `"text":{"size": 5, "align": "center", "following": null, "text": "Hello, CLOiSim", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
+    + 'Following object feature' in 'Text' marker
+      + Enable following function
+        + Input target object name in simulation on "following" field.
+        + `"text":{"size": 5, "align": "center", "following": "CLOI_Porter_Robot", "text": "Hello, CLOiSim!!", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
+      + Disable following function 
+        + `"text":{"size": 5, "align": "center", "following": "", "text": "Hello, CLOiSim", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
+        + `"text":{"size": 5, "align": "center", "following": null, "text": "Hello, CLOiSim", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
 
 
 #### Examples
