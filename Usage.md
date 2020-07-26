@@ -56,7 +56,7 @@ Camera control is quite intuitive like a FPS game.
   - Moves screen view-port 
 
 
-### Control service 
+### Simulation control service (external)
 
 CLOiSim supports web-based simulation control service through websocket as an external interface.
 
