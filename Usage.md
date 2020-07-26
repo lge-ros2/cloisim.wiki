@@ -22,12 +22,38 @@ or you can execute '***./run.sh***' script in release [binary](https://github.co
 
 ### Simulation Manipulation
 
+#### General
 Ctrl + R : Reset simulation
 
-After select object,
+#### Object Control
+
+After select object you want,
 - Shift + T : Translation
 - Shift + R : Rotation
 - Shift + Y : Translation + Rotation
+
+#### Camera Following mode
+
+Choose one object from the list on the bottom right corner.
+
+if you want cancel the following mode, choose '--unfollowing--' menu from the list.
+
+#### Camera control
+
+Camera control is quite intuitive like a FPS game.
+
+- W/S/A/D
+  - W: Move Forward
+  - S: Move Backward
+  - A: Move Left(sidestep left)
+  - D: Move Right(sidestep right)
+
+- Q/Z
+  - Q: Move upward
+  - Z: Move downward
+
+- Mouse pointer with pressing "center button" on the mouse 
+  - Moves screen view-port 
 
 
 ### Control service 
