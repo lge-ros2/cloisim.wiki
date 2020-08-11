@@ -37,11 +37,11 @@ fi
  
 ## 1. check and edit here
 ##    set the location of protogen in absolute path
-PROTOGEN="/home/yg/Work/lgrs_config/SimulatorInstance/cloisim/protobuf-net/src/protogen/bin/Release/netcoreapp3.0/protogen"
+PROTOGEN="../../../../protobuf-net/src/protogen/bin/Release/netcoreapp3.0/protoge"
  
 ## 2. check and edit here
 ##    set the location of protobuf messages in absolute path
-PROTO_MSGS_PATH="/home/yg/Work/lgrs_config/SimulatorInstance/gazebo/gazebo/gazebo/msgs/"
+PROTO_MSGS_PATH="../../../../sim-device/driver_sim/msgs/"
  
 eval "$PROTOGEN -I$PROTO_MSGS_PATH --csharp_out=$TARGET_PATH *.proto"
 ```
