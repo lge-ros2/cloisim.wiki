@@ -24,13 +24,15 @@ or you can execute '***./run.sh***' script in release [binary](https://github.co
 
 #### General
 Ctrl + R : Reset simulation
+Ctrl + Shift + R : simulation Full reset like restart
 
 #### Object Control
 
 After select object you want,
-- Shift + T : Translation
-- Shift + R : Rotation
-- Shift + Y : Translation + Rotation
+- T : Translation
+- R : Rotation
+- Y : Translation + Rotation
+- X : Change manipulation space
 
 #### Camera Following mode
 
