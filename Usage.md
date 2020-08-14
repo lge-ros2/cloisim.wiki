@@ -110,6 +110,20 @@ Just send a request data as a JSON format.
 
 
 #### Examples
+##### markers
+```
+> {"command":"add","markers":[{"group":"sample","id":4,"type":"text","color":"red","text":{"size":5,"align":"center","following":"cloi1","text":"Hello!!!!\nCLOiSim!!","point":{"x":1.0,"y":1.0,"z":4.0}}}]}
+< {
+  "command": "add",
+  "result": "ok",
+  "lines": null,
+  "texts": null,
+  "boxes": null,
+  "spheres": null
+}
+```
+
+##### control
 ```
 cloi2_ws$ wsdump.py ws://127.0.0.1:8080/control
 > {"command": "reset"}
