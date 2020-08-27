@@ -19,10 +19,14 @@
     
 1. Press the **'Build'** button.
 
-1. **Last important things!** Due to 'protobuf-net' plugin issue after build, we need a copy plugin into build output.
-   (We are investigating the issue)
-   * Change directory to root project path
-      * cd multi-robot-simulator;
+
+***
+
+_**Below process is not required anymore since release version CLOiSim-1.6.0.**_
+
+~~1. **Last important things!** Due to 'protobuf-net' plugin issue after build, we need a copy plugin into build output. (We are investigating the issue)~~
+   * ~~Change directory to root project path~~
+      * ~~cd multi-robot-simulator;~~
       
-   * Copy 'protobuf-net' library to output directory. Assume '/cloisim_release'.
-      * cp Assets/Plugins/protobuf-net.2.4.6/lib/net40/protobuf-net.dll /cloisim_release/CLOiSim_Data/Managed
+   * ~~Copy 'protobuf-net' library to output directory. Assume '/cloisim_release'.~~
+      * ~~cp Assets/Plugins/protobuf-net.2.4.6/lib/net40/protobuf-net.dll /cloisim_release/CLOiSim_Data/Managed***~~
