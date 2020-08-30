@@ -70,8 +70,8 @@ Just send a request data as a JSON format.
 + **control**  => *url: ws://127.0.0.1:8080/control*
     + Reset simulation
         + `{"command": "reset"}`
-    + Get device list
-        + `{"command": "device_list"}`
+    + Get connected device list
+        + `{"command": "connected_devices_list"}`
     
 + **markers**  => *url: ws://127.0.0.1:8080/markers*
     + Markers are consist of 'group', 'id', 'type', 'color'.
@@ -132,9 +132,9 @@ cloi2_ws$ wsdump.py ws://127.0.0.1:8080/control
   "result": "ok"
 }
 
-> {"command": "device_list"}
+> {"command": "connected_devices_list"}
 < {
-  "command": "device_list",
+  "command": "connected_devices_list",
   "result": [
     {
       "UnityRosInit": 49152,
