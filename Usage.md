@@ -30,8 +30,11 @@ Ctrl + Shift + R : simulation Full reset like restart
 
 After select object you want,
 - T : Translation
+  - + Shift : Snapping
 - R : Rotation
+  - + Shift : Snapping
 - Y : Translation + Rotation
+  - + Shift : Snapping
 - X : Change manipulation space
 
 #### Camera Following mode
