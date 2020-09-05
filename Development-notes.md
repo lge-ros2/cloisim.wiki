@@ -1,4 +1,11 @@
+# Development with VSCode Editor
+
+If you have trouble with intellisense(?), go extension settings from 'Microsoft C#(ms-dotnettools.csharp)' in Extensions view (Ctrl+Shift+X). 
+
+And change the option 'Omnisharp: UseGlobal Mono' set to "always".
+
 # SDFormat for C#(Unity)
+
 ## Overview
 Mainly these are following the specification from http://sdformat.org/spec.
 It is designed as 4-parts of modules. And those codes are not fully meet the specification yet.
