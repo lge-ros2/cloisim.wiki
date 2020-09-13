@@ -83,8 +83,17 @@ Just send a request data as a JSON format.
 + **control**  => *url: ws://127.0.0.1:8080/control*
     + Reset simulation
         + `{"command": "reset"}`
-    + Get connected device list
-        + `{"command": "connected_devices_list"}`
+    + Get device list
+        + `{"command": "device_list"}`
+        + options:
+          + filter: `{"command": "device_list", "filter": "CLOi"}`
+          + indenting JSON format: `{"command": "device_list", "indent": false}`
+          + example: `{"command": "device_list", "filter": "CLOi", "indent": false}`
+    + Get topic list
+        + `{"command": "topic_list"}`
+          + filter: `{"command": "topic_list", "filter": "CLOi"}`
+          + indenting JSON format: `{"command": "topic_list", "indent": false}`
+          + example: `{"command": "topic_list", "filter": "CLOi", "indent": false}`
     
 + **markers**  => *url: ws://127.0.0.1:8080/markers*
     + Markers are consist of 'group', 'id', 'type', 'color'.
@@ -145,9 +154,9 @@ cloi2_ws$ wsdump.py ws://127.0.0.1:8080/control
   "result": "ok"
 }
 
-> {"command": "connected_devices_list"}
+> {"command": "device_list"}
 < {
-  "command": "connected_devices_list",
+  "command": "device_list",
   "result": [
     {
       "UnityRosInit": 49152,
