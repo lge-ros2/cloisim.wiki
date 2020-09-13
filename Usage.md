@@ -148,26 +148,67 @@ Just send a request data as a JSON format.
 ##### control
 ```
 cloi2_ws$ wsdump.py ws://127.0.0.1:8080/control
+
 > {"command": "reset"}
 < {
   "command": "reset",
   "result": "ok"
 }
 
-> {"command": "device_list"}
+> {"command": "device_list", filter:"cloi1", indent:true}
 < {
   "command": "device_list",
-  "result": [
-    {
-      "UnityRosInit": 49152,
-      "SeochoTowerSeochoTowerElevatorSystem": 49153,
-      "cloi1lidar": 49154,
-      "cloi1gps": 49155,
-      "cloi1MICOM_SENSOR": 49156,
-      "cloi1MICOM_INPUT": 49157,
-      "cloi1realsensergbInfo": 49158,
-      "cloi1realsensergb": 49159
+  "result": {
+    "cloi1": {
+      "MULTICAMERA": {
+        "multi_camera": {
+          "Info": 49154,
+          "Data": 49155
+        }
+      },
+      "CAMERA": {
+        "camera": {
+          "Info": 49156,
+          "Data": 49157
+        }
+      },
+      "DEPTHCAMERA": {
+        "depthcamera": {
+          "Info": 49158,
+          "Data": 49159
+        }
+      },
+      "REALSENSE": {
+        "realsense": {
+          "Info": 49160,
+          "colorInfo": 49168,
+          "colorData": 49169,
+          "ir1Info": 49170,
+          "ir1Data": 49171,
+          "ir2Info": 49172,
+          "ir2Data": 49173,
+          "depthInfo": 49174,
+          "depthData": 49175
+        }
+      },
+      "LASER": {
+        "lidar": {
+          "Info": 49161,
+          "Data": 49162
+        }
+      },
+      "GPS": {
+        "gps": {
+          "Info": 49163,
+          "Data": 49164
+        }
+      }
     }
-  ]
-}
+  }
+
+> {"command":"topic_list"}
+< {
+  "command":"topic_list",
+  "result":{"WorldUnityRosClock":49152,"SeochoTowerElevatorSystemControl":49153,"cloi1multi_cameraInfo":49154,"cloi1multi_cameraData":49155,"cloi1cameraInfo":49156,"cloi1cameraData":49157,"cloi1depthcameraInfo":49158,"cloi1depthcameraData":49159,"cloi1realsenseInfo":49160,"cloi1lidarInfo":49161,"cloi1lidarData":49162,"cloi1gpsInfo":49163,"cloi1gpsData":49164,"cloi1RobotControlInfo":49165,"cloi1RobotControlTx":49166,"cloi1RobotControlRx":49167,"cloi1realsensecolorInfo":49168,"cloi1realsensecolorData":49169,"cloi1realsenseir1Info":49170,"cloi1realsenseir1Data":49171,"cloi1realsenseir2Info":49172,"cloi1realsenseir2Data":49173,"cloi1realsensedepthInfo":49174,"cloi1realsensedepthData":49175}}
+
 ```
