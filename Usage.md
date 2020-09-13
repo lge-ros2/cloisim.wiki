@@ -26,15 +26,25 @@ or you can execute '***./run.sh***' script in release [binary](https://github.co
 Ctrl + R : Reset simulation
 Ctrl + Shift + R : simulation Full reset like restart
 
+#### Object spawning 
+
+Choose one of model on the top of screen.[Box], [Cylinder], [Sphere]
+
+Pressing 'Left-Ctrl' Key,
+- Spawning:
+  - (+) Click the left mouse button on the pointer
+- Remove:
+  - (+) Click the right mouse button on the object already spawned
+
 #### Object Control
 
 After select object you want,
 - T : Translation
-  - + Shift : Snapping
+  - (+) Shift : Snapping
 - R : Rotation
-  - + Shift : Snapping
+  - (+) Shift : Snapping
 - Y : Translation + Rotation
-  - + Shift : Snapping
+  - (+) Shift : Snapping
 - X : Change manipulation space
 
 #### Camera Following mode
