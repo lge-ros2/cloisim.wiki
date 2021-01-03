@@ -11,12 +11,16 @@ $ sudo apt-get install libvulkan1 fonts-nanum
 > *export CLOISIM_MODEL_PATH="/home/Unity/cloisim/sample-resources/models"*          
 > *export CLOISIM_WORLD_PATH="/home/Unity/cloisim/sample-resources/worlds"*
 
-* ***./CLOiSim.x86_64 -worldFile cloisim.world***
+```shell
+$ export LD_LIBRARY_PATH=./CLOiSim_Data/Plugins/:$LD_LIBRARY_PATH
+$ ./CLOiSim.x86_64 -worldFile cloisim.world
+```
 
 ##### or you can execute '***./run.sh***' script in release [binary](https://github.com/lge-ros2/multi-robot-simulator/releases) version.
 
-* ***./run.sh cloisim.world***
-
+```shell
+$ ./run.sh cloisim.world
+```
 
 ### After run 'CLOiSim'
 
