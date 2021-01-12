@@ -5,45 +5,46 @@
 
 If 'dotnet' command is not work, you need to install 'dotnet' package first as a prerequisite.
 
-### Prerequisite for Protogen installation based on Ubuntu 18.04
-```
-$ wget https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+### Prerequisite for Protogen installation based on Ubuntu.
+
+Follow the official guideline for latest version. => [Install the .NET SDK or the .NET Runtime on Ubuntu](https://docs.microsoft.com/ko-kr/dotnet/core/install/linux-ubuntu#2004-)
+
+```shell
+$ wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 $ sudo dpkg -i packages-microsoft-prod.deb
+
 $ sudo apt-get update; \
   sudo apt-get install -y apt-transport-https && \
   sudo apt-get update && \
-  sudo apt-get install -y dotnet-sdk-3.1
+  sudo apt-get install -y dotnet-sdk-5.0
 ```
 
 ### Download and Install
 
-```
-$ dotnet tool install --global protobuf-net.Protogen --version 3.0.29
+```shell
+$ dotnet tool install --global protobuf-net.Protogen --version 3.0.73
 ```
 
 #### Check
 Now you can type and run command 'protogen' like below
 
 ```
-yg@ros-sim:protogen$ protogen
+yg@ros-sim:~$ protogen
 Missing input file.
 ```
 
-Please check below path if your command is not found.
+If your command is not found, please check following path. (**/home/$USER/.dotnet/tools/protogen**)
 
-**/{your home directory}/.dotnet/tools/protogen**
-
-```
+```shell
 root@ros-sim:/opt# protogen
 bash: protogen: command not found
 ```
-
 
 ### Generate
 
 #### Example for CSharp
 
-```
+```shell
 $ protogen *.proto --proto_path=/home/yg/Work/sim-device/driver_sim/msgs/ --csharp_out=./
 ```
 
