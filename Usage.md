@@ -72,6 +72,7 @@ Camera control is quite intuitive like a FPS game.
   - S: Move Backward
   - A: Move Left(sidestep left)
   - D: Move Right(sidestep right)
+    - (+) Space: moving only on current plane(X,Z axis)
 
 - Q/Z
   - Q: Move upward
