@@ -68,8 +68,8 @@ if you want cancel the following mode, choose '--unfollowing--' menu from the li
 Camera control is quite intuitive like a FPS game.
 
 - W/S/A/D
-  - W: Move Forward
-  - S: Move Backward
+  - W or Mouse Scroll Up: Move Forward
+  - S or Mouse Scroll Down: Move Backward
   - A: Move Left(sidestep left)
   - D: Move Right(sidestep right)
     - (+) Space: moving only on current plane(X,Z axis)
