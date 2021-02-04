@@ -1,1 +1,1 @@
-Build guide is for developer.
+Build guide is only for developer.
