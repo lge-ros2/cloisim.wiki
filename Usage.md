@@ -13,7 +13,7 @@ $ sudo apt-get install libvulkan1 fonts-nanum
 
 ```shell
 $ export LD_LIBRARY_PATH=./CLOiSim_Data/Plugins/:$LD_LIBRARY_PATH
-$ ./CLOiSim.x86_64 -worldFile cloisim.world
+$ ./CLOiSim.x86_64 -world cloisim.world
 ```
 
 ##### or you can execute '***./run.sh***' script in release [binary](https://github.com/lge-ros2/multi-robot-simulator/releases) version.
@@ -86,11 +86,18 @@ Camera control is quite intuitive like a FPS game.
 
 CLOiSim supports web-based simulation control service through websocket as an external interface.
 
+default service port is 8080, but you can change service port setting environment variable
+
+```shell
+export CLOISIM_SERVICE_PORT=8080
+```
+
 websocket service path: ***ws://127.0.0.1:8080/{service-name}***
 
 Just send a request data as a JSON format.
 
 #### Supporting Service Name
+
 + **control**  => *url: ws://127.0.0.1:8080/control*
     + Reset simulation
         + `{"command": "reset"}`
