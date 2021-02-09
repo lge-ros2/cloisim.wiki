@@ -24,9 +24,9 @@ $ ./run.sh cloisim.world
 
 ### After run 'CLOiSim'
 
-  * *'[simdevice](https://github.com/lge-ros2/sim-device)' ros2 packages for transporting sensor data are required.*
+  * *'[cloisim_ros](https://github.com/lge-ros2/cloisim_ros)' ros2 packages for transporting sensor data are required.*
   
-  * *Run bringup node in '[simdevice](https://github.com/lge-ros2/sim-device)' ros2 packages*
+  * *Run bringup node in '[cloisim_ros](https://github.com/lge-ros2/cloisim_ros)' ros2 packages*
 
   * *And have fun!!!*
 
