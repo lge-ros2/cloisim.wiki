@@ -9,7 +9,7 @@ $ sudo apt-get install libvulkan1 fonts-nanum
 #### Set environment path like below and run CLOiSim.
 
 ```shell
-$ export CLOISIM_MODEL_PATH="/home/Unity/cloisim/sample_resources/media"
+$ export CLOISIM_FILES_PATH="/home/Unity/cloisim/sample_resources/media"
 $ export CLOISIM_MODEL_PATH="/home/Unity/cloisim/sample_resources/models"
 $ export CLOISIM_WORLD_PATH="/home/Unity/cloisim/sample_resources/worlds"
 $ ./CLOiSim.x86_64 -world cloisim.world
