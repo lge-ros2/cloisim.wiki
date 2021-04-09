@@ -2,7 +2,7 @@
 
 ### Unity + SDF = Multi-Robot Simulator
 
-libraries: NetMQ(same as zmq) + XML(for SDF parsing) + Google Protobuf(protobuf-net)
+libraries: NetMQ(same as zmq) + XML(for SDF parsing) + Google Protobuf(protobuf-net) + Assimp(assimp-Net for 3d-Asset importing)
 
 Follow the [develop](https://github.com/lge-ros2/cloisim/tree/develop) branch for latest(developing).
 
