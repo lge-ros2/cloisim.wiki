@@ -3,7 +3,7 @@
 #### Install prerequisite libraries
 
 ```shell
-$ sudo apt-get install libvulkan1 fonts-nanum
+$ sudo apt-get install libvulkan1
 ```
 
 #### Set environment path like below and run CLOiSim.
