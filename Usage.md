@@ -1,9 +1,13 @@
 ### Run 'CLOiSim'
 
+#### Check environment
+
+Make sure if graphic driver is installed in your machine.
+
 #### Install prerequisite libraries
 
 ```shell
-$ sudo apt-get install libvulkan1
+$ sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
 
 #### Set environment path like below and run CLOiSim.
