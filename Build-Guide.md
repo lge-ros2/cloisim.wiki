@@ -1,10 +1,14 @@
 1. First, You need a Unity Editor to build a project. Download and install [Unity Editor](https://unity3d.com/get-unity/download)
 
-2. Install prerequisite libraries
+2. Install prerequisite libraries and git tools
+
+   - for windows user install [git tools](https://git-scm.com/download/win)
 
 ```shell
 $ sudo apt-get install git libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
+
+
 
 3. Open the project folder where you clone the git repository.
 
