@@ -3,7 +3,7 @@
 2. Install prerequisite libraries
 
 ```shell
-$ sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
+$ sudo apt-get install git libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
 
 3. Open the project folder where you clone the git repository.
