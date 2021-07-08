@@ -8,19 +8,16 @@
 $ sudo apt-get install git libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
 
-
-
 3. Open the project folder where you clone the git repository.
 
-4. You will see popup window if you open it at first time.
-    - ***Don't forget to import 'Import TMP Essentials'  when TMP Importer windows popuped.***
-    - if you missed that, Go to **[Window]** -> **[Package Manager]**, Install the `TextMeshPro` Package following below screenshot.
-    - ![textmehsPro](https://user-images.githubusercontent.com/21001946/124845838-860c2080-dfd2-11eb-80e3-fa27033a2a45.png)
-
-5. Open MainScene.unity file in `Assets/Scenes`
+4. Open MainScene.unity file in `Assets/Scenes`
 
     * ![Screenshot from 2021-07-08 09-41-27](https://user-images.githubusercontent.com/21001946/124846990-edc36b00-dfd4-11eb-9c17-dd0737fe6040.png)
 
+5. You will see popup window if you open it at first time.
+    - ***Don't forget to import 'Import TMP Essentials'  when TMP Importer windows popuped.***
+    - if you missed that, Go to **[Window]** -> **[Package Manager]**, Install the `TextMeshPro` Package following below screenshot.
+    - ![textmehsPro](https://user-images.githubusercontent.com/21001946/124845838-860c2080-dfd2-11eb-80e3-fa27033a2a45.png)
 
 6. Just press `Play` button in Editor mode if it works well
 
