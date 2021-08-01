@@ -117,10 +117,10 @@ Just send a request data as a JSON format.
           + example: `{"command": "topic_list", "filter": "CLOi", "indent": false}`
     
 + **markers**  => *url: ws://127.0.0.1:8080/markers*
-    + Markers are consist of 'group', 'id', 'type', 'color'.
-        + 'id' must be unique in 'group'.
-        + Check supporing color type in below
-            + Red, Green, Blue, Gray, Orange, Lime, Pink, Purple, Navy, Aqua, Cyan, Magenta, Yellow, Black
+    + Markers are consist of `group`, `id`, `type`, `color`.
+        + **`id`** must be **unique** in `group`.
+        + Check supporting color type in below
+            + _Red, Green, Blue, Gray, Orange, Lime, Pink, Purple, Navy, Aqua, Cyan, Magenta, Yellow, Black_
         + There are four types of 'type'. Must describe _**type properties**_ for each type.
             + line
                 + `"line":{"size":0.03, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1, "y":1.1, "z":10.0}}}`
@@ -132,8 +132,9 @@ Just send a request data as a JSON format.
                 + `"box":{"size": 0.2, "point":{"x": 2.1, "y": 3.2, "z": 4.1}}`
     
     + Examples
-      + Add markers
-          + `{"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", (_**type_properties**_ here)},]}`
+      + Adding markers command format
+          + {"command":"add", "markers":[{"group":"sample","id":4,"type":"`type what you want`","color":"red", `Describe 'type properties' here`}]}
+      + Add markers (`line` type)
           + `{"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", "line":{"size":0.03, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1, "y":1.1, "z":10.0}}},]}`
       + Modify markers
           + `{"command":"modify", "markers":[{"group":"sample", "id":4, "type":"line", "color":"blue", "line":{"size":0.05, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1,"y":1.1,"z":5.0}}},]}`
