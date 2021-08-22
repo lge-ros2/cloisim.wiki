@@ -10,16 +10,27 @@ Make sure if graphic driver is installed in your machine.
 $ sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
 
-#### Set environment path like below and run CLOiSim.
+#### Set environment path like below
 
 ```shell
 $ export CLOISIM_FILES_PATH="/home/Unity/cloisim/sample_resources/media"
 $ export CLOISIM_MODEL_PATH="/home/Unity/cloisim/sample_resources/models"
 $ export CLOISIM_WORLD_PATH="/home/Unity/cloisim/sample_resources/worlds"
+```
+
+#### Run CLOiSim
+
+world file should be located in 'CLOISIM_WORLD_PATH' path
+
+##### Option A
+
+```shell
 $ ./CLOiSim.x86_64 -world cloisim.world
 ```
 
-##### or you can execute '***./run.sh***' script in release [binary](https://github.com/lge-ros2/multi-robot-simulator/releases) version.
+##### Option B
+
+you can execute '***./run.sh***' script in release [binary](https://github.com/lge-ros2/multi-robot-simulator/releases) version.
 
 ```shell
 $ ./run.sh cloisim.world
