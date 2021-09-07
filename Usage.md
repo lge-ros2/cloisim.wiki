@@ -1,14 +1,25 @@
-### Run 'CLOiSim'
+## Prerequisite
 
-#### Check environment
+### Check environment
 
-Make sure if graphic driver is installed in your machine.
+Make sure if _graphic driver_ is installed in your machine.
 
-#### Install prerequisite libraries
+### Install prerequisite libraries
 
 ```shell
 $ sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
+
+## Run `CLOiSim`
+
+### Editor Mode
+
+TBD
+
+
+### Binary Mode
+
+world file should be located in 'CLOISIM_WORLD_PATH' path
 
 #### Set environment path like below
 
@@ -17,10 +28,6 @@ $ export CLOISIM_FILES_PATH="/home/Unity/cloisim/sample_resources/media"
 $ export CLOISIM_MODEL_PATH="/home/Unity/cloisim/sample_resources/models"
 $ export CLOISIM_WORLD_PATH="/home/Unity/cloisim/sample_resources/worlds"
 ```
-
-#### Run CLOiSim
-
-world file should be located in 'CLOISIM_WORLD_PATH' path
 
 ##### Option A
 
@@ -36,7 +43,7 @@ you can execute '***./run.sh***' script in release [binary](https://github.com/l
 $ ./run.sh cloisim.world
 ```
 
-### After run 'CLOiSim'
+## After run `CLOiSim`
 
   * *'[cloisim_ros](https://github.com/lge-ros2/cloisim_ros)' ros2 packages for transporting sensor data are required.*
   
