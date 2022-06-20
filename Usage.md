@@ -10,6 +10,12 @@ Make sure if _graphic driver_ is installed in your machine.
 $ sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
 
+#### for Ubuntu 21.04/22.04
+
+```shell
+$ sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/libdl.so
+```
+
 ## Run `CLOiSim`
 
 ### Editor Mode
