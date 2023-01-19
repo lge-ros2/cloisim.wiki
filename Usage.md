@@ -20,11 +20,14 @@ sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/libdl.so
 
 When you got this message in eidtor's console.
 ```
-no usable version of libssl was found aborted (core dumped) unity
+No usable version of libssl was found
+Aborted (core dumped)
 ```
 
 Install these.
 ```
+wget -q http://security.ubuntu.com/ubuntu/pool/main/o/openssl1.0/libssl1.0.0_1.0.2n-1ubuntu5.10_amd64.deb
+sudo dpkg -i libssl1.0.0_1.0.2n-1ubuntu5.10_amd64.deb 
 ```
 
 
