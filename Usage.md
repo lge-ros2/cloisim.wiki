@@ -10,22 +10,27 @@ Make sure if _graphic driver_ is installed in your machine.
 sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ```
 
-#### for Ubuntu 21.04/22.04
+#### Troubleshooting for Unity Editor on Ubuntu 22.04/21.04
 
+##### When you got this message in editor's console.
+
+```
+DllNotFoundException: libdl.so assembly:<unknown assembly> type:<unknown type> member:(null)
+```
+
+Do this.
 ```shell
 sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/libdl.so
 ```
 
-##### Troubleshooting for Unity Editor on Ubuntu 22.04
-
-When you got this message in eidtor's console.
+##### When you got this message in editor's console.
 ```
 No usable version of libssl was found
 Aborted (core dumped)
 ```
 
 Install these.
-```
+```shell
 wget -q http://security.ubuntu.com/ubuntu/pool/main/o/openssl1.0/libssl1.0.0_1.0.2n-1ubuntu5.10_amd64.deb
 sudo dpkg -i libssl1.0.0_1.0.2n-1ubuntu5.10_amd64.deb 
 ```
