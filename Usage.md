@@ -16,6 +16,18 @@ sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/libdl.so
 ```
 
+##### Troubleshooting for Unity Editor on Ubuntu 22.04
+
+When you got this message in eidtor's console.
+```
+no usable version of libssl was found aborted (core dumped) unity
+```
+
+Install these.
+```
+```
+
+
 ## Run `CLOiSim`
 
 ### Editor Mode
