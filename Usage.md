@@ -15,17 +15,6 @@ sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
 ##### When you got this message in editor's console.
 
 ```
-DllNotFoundException: libdl.so assembly:<unknown assembly> type:<unknown type> member:(null)
-```
-
-Do this.
-```shell
-sudo apt install libc6-dev-amd64 libc6-i386
-sudo ln -s /usr/lib64/libdl.so.2 /usr/lib64/libdl.so
-```
-
-##### When you got this message in editor's console.
-```
 No usable version of libssl was found
 Aborted (core dumped)
 ```
@@ -34,6 +23,18 @@ Install these.
 ```shell
 wget -q http://security.ubuntu.com/ubuntu/pool/main/o/openssl1.0/libssl1.0.0_1.0.2n-1ubuntu5.10_amd64.deb
 sudo dpkg -i libssl1.0.0_1.0.2n-1ubuntu5.10_amd64.deb 
+```
+
+##### When you got this message in editor's console.
+
+```
+DllNotFoundException: libdl.so assembly:<unknown assembly> type:<unknown type> member:(null)
+```
+
+Do this.
+```shell
+sudo apt install --reinstall libc6
+sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.so
 ```
 
 
