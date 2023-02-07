@@ -20,7 +20,8 @@ DllNotFoundException: libdl.so assembly:<unknown assembly> type:<unknown type> m
 
 Do this.
 ```shell
-sudo apt install libc6-dev-amd64 libc6-dev-i386 libncurses5
+sudo apt install libc6-dev-amd64 libc6-i386
+sudo ln -s /usr/lib64/libdl.so.2 /usr/lib64/libdl.so
 ```
 
 ##### When you got this message in editor's console.
