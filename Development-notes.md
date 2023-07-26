@@ -1,8 +1,31 @@
 # Development with VSCode Editor
 
-If you have trouble with intellisense(?), go extension settings from 'Microsoft C#(ms-dotnettools.csharp)' in Extensions view (Ctrl+Shift+X). 
+Install extention for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
 
-And change the option 'Omnisharp: UseGlobal Mono' set to "always".
+detail description
+```
+Name: C#
+Id: ms-dotnettools.csharp
+Description: Base language support for C#
+Version: 1.26.0
+Publisher: Microsoft
+VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
+```
+
+
+1. sudo snap install dotnet-sdk --classic --channel=7.0 
+
+1. install `mono-devel` in Ubuntu. Refer to [mono-project site](https://www.mono-project.com/download/stable/#download-lin).
+```
+sudo apt install ca-certificates gnupg
+sudo gpg --homedir /tmp --no-default-keyring --keyring /usr/share/keyrings/mono-official-archive-keyring.gpg --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/mono-official-archive-keyring.gpg] https://download.mono-project.com/repo/ubuntu stable-focal main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
+sudo apt update
+```
+
+And change the option 'Omnisharp: Use ModernNet' set to "false".
+
+
 
 # SDFormat for C#(Unity)
 
