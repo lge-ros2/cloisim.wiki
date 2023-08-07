@@ -2,7 +2,15 @@
 
 Install extention for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
 
-1. sudo snap install dotnet-sdk --classic --channel=7.0 
+For ubuntu(linux),
+
+dotnet sdk => refer to [link](https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-2204)                                
+
+mono => refer to [link](https://www.mono-project.com/download/stable/#download-lin).
+
+1. sudo apt install dotnet-sdk-6.0
+
+1. sudo apt install mono-devel
 
 
 # SDFormat for C#(Unity)
