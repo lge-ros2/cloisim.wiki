@@ -4,9 +4,17 @@
 
    - for windows user install [git tools](https://git-scm.com/download/win)
 
-```shell
-$ sudo apt-get install git libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
-```
+   - Version >= 4.0.0
+
+     ```shell
+     sudo apt-get install libgl1 libc6-de> v libxcursor1 libminizip-dev
+     ```
+
+   - Version < 4.0.0
+
+     ```shell
+     sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
+     ```
 
 3. Open the project folder where you clone the git repository.
 
