@@ -7,7 +7,7 @@
    - Version >= 4.0.0
 
      ```shell
-     sudo apt-get install libgl1 libc6-de> v libxcursor1 libminizip-dev
+     sudo apt-get install libgl1 libc6-dev libxcursor1 libminizip-dev
      ```
 
    - Version < 4.0.0
