@@ -22,7 +22,7 @@ $ sudo apt-get update; \
 ### Download and Install
 
 ```shell
-dotnet tool install --global protobuf-net.Protogen --version 3.0.101
+dotnet tool install --global protobuf-net.Protogen --version 3.2.12
 ```
 
 #### Check
