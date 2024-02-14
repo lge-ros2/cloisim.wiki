@@ -6,22 +6,9 @@ Make sure if _graphic driver_ is installed in your machine.
 
 ### Install prerequisite libraries
 
-#### >= 4.0.0
-
-Vulkan does not require anymore since 4.0.0 version of CLOisim.
-
 ```shell
-sudo apt-get install libgl1 libc6-dev libxcursor1 libminizip-dev
+sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev libgdiplus
 ```
-
-#### < 4.0.0
-
-before 4.0.0 version of CLOiSim
-
-```shell
-sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
-```
-
 
 #### Troubleshooting for Unity Editor on Ubuntu 22.04/21.04
 
