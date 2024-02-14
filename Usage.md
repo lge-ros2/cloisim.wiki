@@ -52,7 +52,7 @@ Fallback handler could not load library /home/nav/cloisim/CLOiSim-linux-4.3.0/CL
 Fallback handler could not load library /home/nav/cloisim/CLOiSim-linux-4.3.0/CLOiSim_Data/MonoBleedingEdge/x86_64/libgdiplus.so.0.so
 ```
 
-Do this.
+Please check if below library is installed in advance.
 ```shell
 sudo apt install libgdiplus
 ```
