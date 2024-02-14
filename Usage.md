@@ -51,6 +51,25 @@ sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.
 ```
 
 
+##### When you got this error message in unity debugging log
+
+debugging log
+```
+tail -f ~/.config/unity3d/LGE.CTO.AdvancedRoboticsLab/CLOiSim/Player.log
+```
+
+error message
+```
+Failed to load image: The type initializer for 'System.Drawing.GDIPlus' threw an exception.
+Fallback handler could not load library /home/nav/cloisim/CLOiSim-linux-4.3.0/CLOiSim_Data/MonoBleedingEdge/x86_64/libgdiplus.so.0
+Fallback handler could not load library /home/nav/cloisim/CLOiSim-linux-4.3.0/CLOiSim_Data/MonoBleedingEdge/x86_64/libgdiplus.so.0.so
+```
+
+Do this.
+```shell
+sudo apt install libgdiplus
+```
+
 ## Run `CLOiSim`
 
 ### Editor Mode
