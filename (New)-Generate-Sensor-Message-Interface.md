@@ -7,7 +7,14 @@ If 'dotnet' command is not work, you need to install 'dotnet' package first as a
 
 ### Prerequisite for Protogen installation based on Ubuntu.
 
-Follow the official guideline for latest version. => [Install the .NET SDK or the .NET Runtime on Ubuntu](https://docs.microsoft.com/ko-kr/dotnet/core/install/linux-ubuntu#2004-)
+Do below command first.
+
+```shell 
+sudo apt-get update && \
+sudo apt-get install -y dotnet-sdk-6.0
+```
+
+If it failed to install dotnet-sdk-6.0, follow the official guideline for latest version. => [Install the .NET SDK or the .NET Runtime on Ubuntu](https://docs.microsoft.com/ko-kr/dotnet/core/install/linux-ubuntu#2004-)
 
 ```shell
 $ wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
@@ -20,6 +27,13 @@ $ sudo apt-get update; \
 ```
 
 ### Download and Install
+
+This package requires dotnet 6.0.
+```
+App: /home/yg/.dotnet/tools/protogen
+Architecture: x64
+Framework: 'Microsoft.NETCore.App', version '6.0.0' (x64)
+```
 
 ```shell
 dotnet tool install --global protobuf-net.Protogen --version 3.2.12
