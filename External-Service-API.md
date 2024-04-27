@@ -1,4 +1,4 @@
-### Simulation control service (external)
+# Simulation control
 
 CLOiSim supports web-based simulation control service through websocket as an external interface.
 
@@ -12,7 +12,7 @@ websocket service path: ***ws://127.0.0.1:8080/{service-name}***
 
 Just send a request data as a JSON format.
 
-#### Supporting Service Name
+# Supporting Service Name
 
 + **control**  => *url: ws://127.0.0.1:8080/control*
     + Reset simulation
@@ -66,8 +66,8 @@ Just send a request data as a JSON format.
         + `"text":{"size": 5, "align": "center", "following": null, "text": "Hello, CLOiSim", "point": {"x": 1.0, "y": 3.0, "z": 4.0}}`
 
 
-#### Examples
-##### markers
+# Examples
+## markers
 ```
 > {"command":"add","markers":[{"group":"sample","id":4,"type":"text","color":"red","text":{"size":5,"align":"center","following":"cloi1","text":"Hello!!!!\nCLOiSim!!","point":{"x":1.0,"y":1.0,"z":4.0}}}]}
 < {
