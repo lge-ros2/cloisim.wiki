@@ -80,7 +80,7 @@ Just send a request data as a JSON format.
 }
 ```
 
-##### control
+## control
 ```
 cloi2_ws$ wsdump.py ws://127.0.0.1:8080/control
 
