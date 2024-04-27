@@ -98,7 +98,9 @@ $ ./run.sh cloisim.world
 
   * *And have fun!!!*
 
-### Simulation Manipulation
+## Hot keys 
+
+Here are hot keys for simulation manipulation.
 
 #### General
 Ctrl + R : Reset simulation
