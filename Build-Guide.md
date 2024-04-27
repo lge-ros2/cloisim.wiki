@@ -1,6 +1,6 @@
 1. First, You need a Unity Editor to build a project. Download and install [Unity Editor](https://unity3d.com/get-unity/download)
 
-2. Install prerequisite libraries and git tools
+1. Install prerequisite libraries and git tools
 
    - for windows user install [git tools](https://git-scm.com/download/win)
 
@@ -15,29 +15,32 @@
      ```shell
      sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev
      ```
+1. Open the project folder where you clone the git repository.
 
-3. Open the project folder where you clone the git repository.
+   There is submoulde in repository.
 
-4. Open MainScene.unity file in `Assets/Scenes`
+   * `git clone --recursive https://github.com/username/repo.git`
+
+1. Open MainScene.unity file in `Assets/Scenes`
 
     * ![Screenshot from 2021-07-08 09-41-27](https://user-images.githubusercontent.com/21001946/124846990-edc36b00-dfd4-11eb-9c17-dd0737fe6040.png)
 
-5. You will see popup window if you open it at first time.
+1. You will see popup window if you open it at first time.
     - ***Don't forget to import 'Import TMP Essentials'  when TMP Importer windows popuped.***
     - if you missed that, Go to **[Window]** -> **[Package Manager]**, Install the `TextMeshPro` Package following below screenshot.
     - ![textmehsPro](https://user-images.githubusercontent.com/21001946/124845838-860c2080-dfd2-11eb-80e3-fa27033a2a45.png)
 
-6. Just press `Play` button in Editor mode if it works well
+1. Just press `Play` button in Editor mode if it works well
 
-7. Select menu, **[File]** -> **[Build Settings]**
+1. Select menu, **[File]** -> **[Build Settings]**
 
-8. Choose *'PC, Mac & Linux Standalone'* in Platform list
+1. Choose *'PC, Mac & Linux Standalone'* in Platform list
     - Target Platform: Linux
     - Architeture: x86_64
     - Uncheck all options below
     - (Optional) Compression Method: LZ4HC
     
-9. Press the **'Build'** button.
+1. Press the **'Build'** button.
 
 
 ***
