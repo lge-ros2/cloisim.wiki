@@ -1,4 +1,4 @@
-### Troubleshooting for Unity Editor on Ubuntu 22.04/21.04
+### On Ubuntu 22.04/21.04
 
 #### When you got this message in editor's console.
 
