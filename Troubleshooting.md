@@ -1,6 +1,6 @@
 ### On Ubuntu 22.04/21.04
 
-#### When you got this message in editor's console.
+#### When you got this message in editor's console or Player.log file.
 
 ```
 No usable version of libssl was found
@@ -13,7 +13,7 @@ wget -q http://security.ubuntu.com/ubuntu/pool/main/o/openssl1.0/libssl1.0.0_1.0
 sudo dpkg -i libssl1.0.0_1.0.2n-1ubuntu5.10_amd64.deb 
 ```
 
-#### When you got this message in editor's console.
+#### When you got this message in editor's console or Player.log file.
 
 ```
 DllNotFoundException: libdl.so assembly:<unknown assembly> type:<unknown type> member:(null)
