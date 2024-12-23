@@ -45,13 +45,13 @@ $ ./run.sh cloisim.world
 
 ##### Option C (support since 4.9.6 and only for linux)
 
-you can run headless mode 
+you can run headless mode, sudo permisison can be required to install libraries for headless mode.
 
 ```shell
 $ ./run.sh --headless --world cloisim.world
 ```
 
-you can run non headless mode 
+you can run non-headless mode 
 
 ```shell
 $ ./run.sh --world cloisim.world
