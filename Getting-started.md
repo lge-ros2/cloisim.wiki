@@ -43,6 +43,21 @@ you can execute '***./run.sh***' script in release [binary](https://github.com/l
 $ ./run.sh cloisim.world
 ```
 
+##### Option C (support since 4.9.6)
+
+you can run headless mode 
+
+```shell
+$ ./run.sh --headless --world cloisim.world
+```
+
+you can run non headless mode 
+
+```shell
+$ ./run.sh --world cloisim.world
+```
+
+
 ## After run `CLOiSim`
 
   * *'[cloisim_ros](https://github.com/lge-ros2/cloisim_ros)' ros2 packages for transporting sensor data are required.*
