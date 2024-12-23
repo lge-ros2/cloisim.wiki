@@ -43,7 +43,9 @@ you can execute '***./run.sh***' script in release [binary](https://github.com/l
 $ ./run.sh cloisim.world
 ```
 
-##### Option C (support since 4.9.6 and only for linux)
+##### Option C
+
+※ support since 4.9.6 and only for linux
 
 you can run headless mode, sudo permisison can be required to install libraries for headless mode.
 
