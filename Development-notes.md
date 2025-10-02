@@ -14,12 +14,14 @@ mono => refer to [link](https://www.mono-project.com/download/stable/#download-l
 
 Install extention for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
 
-_specific version **1.24.4**_
+specific version **1.24.4**
 
 Set configuration
 
+```
 vscode://settings/omnisharp.useModernNet: false
 vscode://settings/omnisharp.useGlobalMono: always
+```
 
 # SDFormat for C#(Unity)
 
