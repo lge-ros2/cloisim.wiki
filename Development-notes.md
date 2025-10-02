@@ -1,10 +1,5 @@
 # Development with VSCode Editor
 
-Install extention for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
-
-_specific version **1.24.4**_
-
-
 For ubuntu(linux),
 
 dotnet sdk => refer to [link](https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-2204)                                
@@ -15,6 +10,16 @@ mono => refer to [link](https://www.mono-project.com/download/stable/#download-l
 
 1. sudo apt install mono-devel
 
+## Extension for VScode
+
+Install extention for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
+
+_specific version **1.24.4**_
+
+Set configuration
+
+vscode://settings/omnisharp.useModernNet: false
+vscode://settings/omnisharp.useGlobalMono: always
 
 # SDFormat for C#(Unity)
 
