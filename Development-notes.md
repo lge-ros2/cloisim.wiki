@@ -2,6 +2,9 @@
 
 Install extention for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
 
+_specific version **1.24.4**_
+
+
 For ubuntu(linux),
 
 dotnet sdk => refer to [link](https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-2204)                                
