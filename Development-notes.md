@@ -8,7 +8,7 @@ dotnet sdk => refer to [link](https://learn.microsoft.com/en-us/dotnet/core/inst
 
 mono => refer to [link](https://www.mono-project.com/download/stable/#download-lin).
 
-1. sudo apt install dotnet-sdk-6.0
+1. sudo apt install dotnet-sdk-8.0
 
 1. sudo apt install mono-devel
 
