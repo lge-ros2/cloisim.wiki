@@ -1,4 +1,4 @@
-### On Ubuntu 22.04/21.04
+### On Ubuntu 24.04/22.04/21.04
 
 #### When you got this message in editor's console or Player.log file.
 
