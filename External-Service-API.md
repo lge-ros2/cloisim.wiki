@@ -24,10 +24,10 @@ Just send a request data as a JSON format.
           + indenting JSON format: `{"command": "device_list", "indent": false}`
           + example: `{"command": "device_list", "filter": "CLOi", "indent": false}`
     + Get topic list
-        + `{"command": "topic_list"}`
-          + filter: `{"command": "topic_list", "filter": "CLOi"}`
-          + indenting JSON format: `{"command": "topic_list", "indent": false}`
-          + example: `{"command": "topic_list", "filter": "CLOi", "indent": false}`
+        + `{"command": "port_list"}`
+          + filter: `{"command": "port_list", "filter": "CLOi"}`
+          + indenting JSON format: `{"command": "port_list", "indent": false}`
+          + example: `{"command": "port_list", "filter": "CLOi", "indent": false}`
     
 + **markers**  => *url: ws://127.0.0.1:8080/markers*
     + Markers are consist of `group`, `id`, `type`, `color`.
@@ -141,9 +141,9 @@ cloi2_ws$ wsdump.py ws://127.0.0.1:8080/control
     }
   }
 
-> {"command":"topic_list"}
+> {"command":"port_list"}
 < {
-  "command":"topic_list",
+  "command":"port_list",
   "result":{"WorldUnityRosClock":49152,"SeochoTowerElevatorSystemControl":49153,"cloi1multi_cameraInfo":49154,"cloi1multi_cameraData":49155,"cloi1cameraInfo":49156,"cloi1cameraData":49157,"cloi1depthcameraInfo":49158,"cloi1depthcameraData":49159,"cloi1realsenseInfo":49160,"cloi1lidarInfo":49161,"cloi1lidarData":49162,"cloi1gpsInfo":49163,"cloi1gpsData":49164,"cloi1RobotControlInfo":49165,"cloi1RobotControlTx":49166,"cloi1RobotControlRx":49167,"cloi1realsensecolorInfo":49168,"cloi1realsensecolorData":49169,"cloi1realsenseir1Info":49170,"cloi1realsenseir1Data":49171,"cloi1realsenseir2Info":49172,"cloi1realsenseir2Data":49173,"cloi1realsensedepthInfo":49174,"cloi1realsensedepthData":49175}}
 
 ```
