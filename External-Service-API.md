@@ -24,7 +24,7 @@ Just send a request data as a JSON format.
           + indenting JSON format: `{"command": "device_list", "indent": false}`
           + example: `{"command": "device_list", "filter": "CLOi", "indent": false}`
     + Get topic list
-        + `{"command": "port_list"}`
+        + `{"command": "port_list"}` since CLOiSim-4.14.1, But, "topic_list" before CLOiSim-4.14.1
           + filter: `{"command": "port_list", "filter": "CLOi"}`
           + indenting JSON format: `{"command": "port_list", "indent": false}`
           + example: `{"command": "port_list", "filter": "CLOi", "indent": false}`
