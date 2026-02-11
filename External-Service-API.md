@@ -28,7 +28,11 @@ Just send a request data as a JSON format.
           + filter: `{"command": "port_list", "filter": "CLOi"}`
           + indenting JSON format: `{"command": "port_list", "indent": false}`
           + example: `{"command": "port_list", "filter": "CLOi", "indent": false}`
-    
+    + Start recording  since CLOiSim-4.14.1
+        + `{"command": "start_record", "filename": "capture_simulation"}`
+    + Stop recording  since CLOiSim-4.14.1
+        + `{"command": "stop_record"}`
+
 + **markers**  => *url: ws://127.0.0.1:8080/markers*
     + Markers are consist of `group`, `id`, `type`, `color`.
         + **`id`** must be **unique** in `group`.
