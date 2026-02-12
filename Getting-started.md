@@ -7,8 +7,15 @@ Make sure if _graphic driver_ is installed in your machine.
 ### Install prerequisite libraries
 
 ```shell
-sudo apt-get install libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev libgdiplus
+sudo apt-get install -y libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev libgdiplus
 ```
+
+Since CLOiSim-4.14.1
+
+```shell
+sudo apt-get install -y libgl1 libvulkan1 libc6-dev libxcursor1 libminizip-dev libgdiplus ffmpeg
+```
+
 
 ## Run `CLOiSim`
 
