@@ -36,7 +36,7 @@ Framework: 'Microsoft.NETCore.App', version '6.0.0' (x64)
 ```
 
 ```shell
-dotnet tool install --global protobuf-net.Protogen --version 3.2.12
+dotnet tool install --global protobuf-net.Protogen --version 3.2.52
 ```
 
 #### Check
