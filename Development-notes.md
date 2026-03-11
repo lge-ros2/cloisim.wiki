@@ -12,15 +12,19 @@ mono => refer to [link](https://www.mono-project.com/download/stable/#download-l
 
 ## Extension for VScode
 
-Install extention for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
+Install extension for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
 
 specific version **1.24.4**
 
-Set configuration
+Set configuration for .vscode/setting.json
 
 ```
-vscode://settings/omnisharp.useModernNet: false
-vscode://settings/omnisharp.useGlobalMono: always
+{
+	"editor.tabSize": 4,
+	"dotnet.server.useOmnisharp": true,
+	"dotnet.preferCSharpExtension": true,
+	"omnisharp.useModernNet": false,
+}
 ```
 
 # SDFormat for C#(Unity)
