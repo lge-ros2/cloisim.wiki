@@ -18,9 +18,8 @@ specific version **1.24.4**
 
 Set configuration for .vscode/setting.json
 
-```
+```json
 {
-	"editor.tabSize": 4,
 	"dotnet.server.useOmnisharp": true,
 	"dotnet.preferCSharpExtension": true,
 	"omnisharp.useModernNet": false,
