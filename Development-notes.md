@@ -1,6 +1,17 @@
 # Development with VSCode Editor
 
-For ubuntu(linux),
+## In Unity
+
+install package like below
+
+<img width="471" height="326" alt="image" src="https://github.com/user-attachments/assets/17d9a755-40b0-41be-897f-ef1c210d3a55" />
+
+
+regenerate .csproj
+
+<img width="437" height="368" alt="image" src="https://github.com/user-attachments/assets/ea11c08b-47f7-4a6b-8332-ee4d8d078187" />
+
+## In ubuntu(linux),
 
 dotnet sdk => refer to [link](https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu-2204)                                
 
@@ -16,15 +27,6 @@ Install extension for Microsoft C#(ms-dotnettools.csharp)' in Extensions view.
 
 specific version **1.24.4**
 
-Set configuration for .vscode/setting.json
-
-```json
-{
-	"dotnet.server.useOmnisharp": true,
-	"dotnet.preferCSharpExtension": true,
-	"omnisharp.useModernNet": false,
-}
-```
 
 # SDFormat for C#(Unity)
 
