@@ -86,9 +86,9 @@ Just send a request data as a JSON format.
                   "x": 222,
                   "y": 111,
                   "z": 0.1,
-                  "r": 0,
-                  "p": 0, 
-                  "y": 0
+                  "roll": 0,
+                  "pitch": 0, 
+                  "yaw": 0
                 }
               },
               {
