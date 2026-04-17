@@ -24,14 +24,38 @@ Just send a request data as a JSON format.
           + indenting JSON format: `{"command": "device_list", "indent": false}`
           + example: `{"command": "device_list", "filter": "CLOi", "indent": false}`
     + Get topic list
-        + `{"command": "port_list"}` since CLOiSim-4.14.1, But, "topic_list" before CLOiSim-4.14.1
+        + `{"command": "port_list"}` since `CLOiSim-4.14.1`, But `{"command": "topic_list"}` before CLOiSim-4.14.1
           + filter: `{"command": "port_list", "filter": "CLOi"}`
           + indenting JSON format: `{"command": "port_list", "indent": false}`
           + example: `{"command": "port_list", "filter": "CLOi", "indent": false}`
-    + Start recording  since CLOiSim-4.14.1
-        + `{"command": "start_record", "filename": "capture_simulation"}`
-    + Stop recording  since CLOiSim-4.14.1
-        + `{"command": "stop_record"}`
+    + Start recording since `CLOiSim-4.14.1`
+        + ```json  
+          {
+            "command": "start_record", 
+            "filename": "capture_simulation"
+          }
+          ```
+          
+    + Stop recording since `CLOiSim-4.14.1`
+        + ```json  
+          {"command": "stop_record"}
+          ```
+    + Teleport specific model since `CLOiSim-5.1.0`
+        + ```json 
+          {
+            "command": "teleport",
+            "target": "model_name",
+            "reset": true,
+            "pose":  {
+              "x": 222,
+              "y": 111,
+              "z": 0.1,
+              "r": 0,
+              "p":0, 
+              "y":0
+            },
+          }
+          ```
 
 + **markers**  => *url: ws://127.0.0.1:8080/markers*
     + Markers are consist of `group`, `id`, `type`, `color`.
