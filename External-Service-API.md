@@ -16,18 +16,50 @@ Just send a request data as a JSON format.
 
 + **control**  => *url: ws://127.0.0.1:8080/control*
     + Reset simulation
-        + `{"command": "reset"}`
+        + ```json  
+          {"command": "reset"}
+          ```
     + Get device list
-        + `{"command": "device_list"}`
+        + ```json  
+          {"command": "device_list"}
+          ```
         + options:
-          + filter: `{"command": "device_list", "filter": "CLOi"}`
-          + indenting JSON format: `{"command": "device_list", "indent": false}`
-          + example: `{"command": "device_list", "filter": "CLOi", "indent": false}`
+          + filter:
+            ```json  
+            {"command": "device_list", "filter": "CLOi"}
+            ```
+          + indenting JSON format:
+            ```json  
+            {"command": "device_list", "indent": false}
+            ```
+          + example:
+            ```json  
+            {"command": "device_list", "filter": "CLOi", "indent": false}
+            ```
+
     + Get topic list
-        + `{"command": "port_list"}` since `CLOiSim-4.14.1`, But `{"command": "topic_list"}` before CLOiSim-4.14.1
-          + filter: `{"command": "port_list", "filter": "CLOi"}`
-          + indenting JSON format: `{"command": "port_list", "indent": false}`
-          + example: `{"command": "port_list", "filter": "CLOi", "indent": false}`
+        + since `CLOiSim-4.14.1`
+          ```json  
+          {"command": "port_list"}
+          ```
+        + but, before `CLOiSim-4.14.1`
+          ```json  
+          {"command": "topic_list"}
+          ```
+        + options:
+          + filter:
+            ```json
+            {"command": "port_list", "filter": "CLOi"}
+            ```
+          + indenting JSON format:
+            ```json  
+            {"command": "port_list", "indent": false}
+            ```
+          + example:
+            ```json  
+            {"command": "port_list", "filter": "CLOi", "indent": false}
+            ```
+
     + Start recording since `CLOiSim-4.14.1`
         + ```json  
           {
@@ -40,20 +72,31 @@ Just send a request data as a JSON format.
         + ```json  
           {"command": "stop_record"}
           ```
+
     + Teleport specific model since `CLOiSim-5.1.0`
         + ```json 
           {
             "command": "teleport",
-            "target": "model_name",
-            "reset": true,
-            "pose":  {
-              "x": 222,
-              "y": 111,
-              "z": 0.1,
-              "r": 0,
-              "p":0, 
-              "y":0
-            },
+            "world_reset": true, // same as Reset simulation
+            "targets": [
+              {
+                "target": "model_name",
+                "restart": true, // reset only specific target model
+                "pose": {
+                  "x": 222,
+                  "y": 111,
+                  "z": 0.1,
+                  "r": 0,
+                  "p": 0, 
+                  "y": 0
+                }
+              },
+              {
+                "target": "model_name2",
+                "restart": false,
+                "pose": {...}
+              }
+            ]
           }
           ```
 
@@ -68,22 +111,36 @@ Just send a request data as a JSON format.
             + text
                 + `"text":{"size": 5, "align": "center", "following": null, "text": "Hello!!!!\nCLOiSim!!", "point": {"x": 1.0, "y": 1.0, "z": 4.0}}`
             + sphere
-                + ` "sphere":{"size":0.1, "point":{"x": 1.1, "y": 2.2, "z": 4.1}}`
+                + `"sphere":{"size":0.1, "point":{"x": 1.1, "y": 2.2, "z": 4.1}}`
             + box
                 + `"box":{"size": 0.2, "point":{"x": 2.1, "y": 3.2, "z": 4.1}}`
     
     + Examples
       + Adding markers command format
-          + {"command":"add", "markers":[{"group":"sample","id":4,"type":"`type what you want`","color":"red", `Describe 'type properties' here`}]}
+          + ```json
+            {"command":"add", "markers":[{"group":"sample","id":4,"type":"`type what you want`","color":"red", `Describe 'type properties' here`}]}
+            ```
+
       + Add markers (`line` type)
-          + `{"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", "line":{"size":0.03, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1, "y":1.1, "z":10.0}}},]}`
+          + ```json
+            {"command":"add", "markers":[{"group":"sample","id":4,"type":"line","color":"red", "line":{"size":0.03, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1, "y":1.1, "z":10.0}}},]}
+            ```
+
       + Modify markers
-          + `{"command":"modify", "markers":[{"group":"sample", "id":4, "type":"line", "color":"blue", "line":{"size":0.05, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1,"y":1.1,"z":5.0}}},]}`
+          + ```json
+            {"command":"modify", "markers":[{"group":"sample", "id":4, "type":"line", "color":"blue", "line":{"size":0.05, "point":{"x":1.1, "y":1.1, "z":3.3}, "endpoint":{"x":1.1,"y":1.1,"z":5.0}}},]}
       + Remove markers
-          + `{"command": "remove", "markers":[{"group":"sample","id":5,"type":"line"},]}`
+            ```
+          + ```json
+            {"command": "remove", "markers":[{"group":"sample","id":5,"type":"line"},]}
+            ```
       + Get markers list
-          + `{"command": "list"}`
-          + `{"command": "list", "filter":{"group": "sample"}}`
+          + ```json
+            {"command": "list"}`
+            ```
+          + ```json
+            {"command": "list", "filter":{"group": "sample"}}
+            ```
 
     + 'Following object feature' in 'Text' marker
       + Enable following function
