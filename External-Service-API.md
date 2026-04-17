@@ -81,7 +81,7 @@ Just send a request data as a JSON format.
             "targets": [
               {
                 "target": "model_name",
-                "restart": true, // reset only specific target model
+                "reset": true, // reset only specific target model
                 "pose": {
                   "x": 222,
                   "y": 111,
@@ -93,7 +93,7 @@ Just send a request data as a JSON format.
               },
               {
                 "target": "model_name2",
-                "restart": false,
+                "reset": false,
                 "pose": {...}
               }
             ]
