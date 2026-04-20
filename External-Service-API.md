@@ -73,6 +73,25 @@ Just send a request data as a JSON format.
           {"command": "stop_record"}
           ```
 
+    + Get target model information since `CLOiSim-5.1.0`
+        + ```json
+          {"command": "get_model_info", "target_model": "my_robot"}
+          ```
+
+        + will get response
+          ```json
+          {
+            "command":"get_model_info",
+            "result": {
+              "name": "NR",
+              "pose": {
+                "position": {"x": 0.0, "y": 0.0, "z": 0.0},
+                "orientation": {"roll": 0.0, "pitch": 0.0, "yaw": 0.0}
+              }
+            }
+          }
+          ```
+
     + Teleport specific model since `CLOiSim-5.1.0`
         + ```json 
           {
