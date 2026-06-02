@@ -1,3 +1,16 @@
+1. There is menu on top-bar CLOiSim/Build/
+
+2. Select machine as you want 
+
+<img width="599" height="253" alt="image" src="https://github.com/user-attachments/assets/760806e2-c5fd-4769-ad45-7e5d6387772c" />
+
+
+
+***
+
+_**Below process is not required anymore since release version CLOiSim-5.3.1.**_
+
+
 1. First, You need a Unity Editor to build a project. Download and install [Unity Editor](https://unity3d.com/get-unity/download)
 
 1. Install prerequisite libraries and git tools
